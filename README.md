@@ -1,5 +1,7 @@
 # MacDuck
 
+**Русский** · [English](README.en.md)
+
 <img src="MacDuck/Utilities/Assets.xcassets/AppIcon.appiconset/image%20233.png" alt="Значок MacDuck" width="96" height="96" align="right">
 
 Утилита для macOS, которая собирает быстрый запуск, историю буфера обмена, список задач и Pomodoro в одном окне. Сделана в рамках учебного проекта.
